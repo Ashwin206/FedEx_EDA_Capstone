@@ -1,5 +1,7 @@
 # FedEx Logistics: Why Are Shipments Late? (SCMS Delivery EDA)
 
+Video Link to Project : https://drive.google.com/file/d/1Uz8MWkyaPO_uMHHaluCAoOgwCaYo9nCB/view?usp=sharing
+
 This is my third project in the course, after PhonePe and MediBuddy. FedEx gave us a delivery dataset and one simple question: **why do some shipments arrive late, and what can be done about it?**
 
 I went through the data, cleaned it, made 27 charts, tested the client's questions properly, and wrote down what I would suggest to the client.
